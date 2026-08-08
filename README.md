@@ -1,3 +1,3 @@
-# zenithone AWS Organization
+# ZenithOne AWS Organization
 
 This repository creates and manages zenithone AWS Organization and sub-accounts.
