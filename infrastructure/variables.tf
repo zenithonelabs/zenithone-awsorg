@@ -12,14 +12,12 @@ variable "otf_state_s3_bucket_name" {}
 variable "otf_state_s3_file_name" {}
 
 variable "github_repository" {
-  description = "GitHub repository allowed to assume the OIDC pipeline role."
-  default     = "zenithone/zenithone-awsorg"
 }
 
 variable "github_repository_branch" {}
 
 variable "github_repository_with_id" {
-  description = "github_repository in GitHub's immutable org/repo ID OIDC subject claim form: \"org@org_id/repo@repo_id\"."
+  description = "GitHub repository immutable subject claim prefix for OIDC. Check repository settings > Actions > OIDC: \"org@org_id/repo@repo_id\"."
 }
 
 # --------------------------------------------- #
