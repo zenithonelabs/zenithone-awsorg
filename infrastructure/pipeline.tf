@@ -21,7 +21,9 @@ resource "aws_iam_role" "pipeline_oidc" {
           StringLike = {
             "token.actions.githubusercontent.com:sub" = [
               "repo:${var.github_repository}:ref:refs/heads/${var.github_repository_branch}",
-              "repo:${var.github_repository}:environment:production"
+              "repo:${var.github_repository}:environment:production",
+              "repo:${var.github_repository_with_id}:ref:refs/heads/${var.github_repository_branch}",
+              "repo:${var.github_repository_with_id}:environment:production"
             ]
           }
         }

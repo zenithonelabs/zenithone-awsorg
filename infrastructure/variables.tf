@@ -18,6 +18,10 @@ variable "github_repository" {
 
 variable "github_repository_branch" {}
 
+variable "github_repository_with_id" {
+  description = "github_repository in GitHub's immutable org/repo ID OIDC subject claim form: \"org@org_id/repo@repo_id\"."
+}
+
 # --------------------------------------------- #
 # ------------------ Project ------------------ #
 # --------------------------------------------- #
