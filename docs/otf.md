@@ -87,7 +87,7 @@ $ aws --version
     ```
     $ export AWS_ACCESS_KEY_ID=AKIA....
     $ export AWS_SECRET_ACCESS_KEY=xxxxxxxx
-    $ export AWS_DEFAULT_REGION=us-east-1
+    $ export AWS_DEFAULT_REGION=eu-west-1
     ```
 
 4. Initialize OpenTofu state
